@@ -1,0 +1,19 @@
+﻿OpenSees extension notice
+=========================
+
+This package contains modifications and additions prepared by Zhibin Wang in
+2026 for stochastic energy-based concrete damage simulation in OpenSees.
+
+The added components include CUDA/GPU hybrid fiber-section computation,
+`Concrete_gpu`, `Bond_SP01_SI`, `MultiDOFDisplacementControl`, the required
+OpenSees registration/integration files, Windows project updates, and example Tcl
+input files.
+
+The package is intended to be used together with OpenSees. The original OpenSees
+software is copyrighted by The Regents of the University of California. The
+OpenSees copyright/license terms are preserved in LICENSE and
+COPYRIGHT_OPENSEES and must be retained in copies or modified versions.
+
+This compact repository does not claim ownership of the upstream OpenSees
+framework. It only collects the extension files and required integration changes
+needed to reproduce the implementation described in the associated paper.
